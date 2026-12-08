@@ -26,7 +26,7 @@ Six builds. Six worlds. Tap a card to open.
 <table align="center" width="100%">
   <tr>
     <td width="50%"><a href="https://github.com/NguyenVinh68/web-dat-do-an-"><img src="assets/project-cards/eatcrew.svg" alt="EatCrew — Đặt món, theo dõi đơn, quản lý quán" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/NguyenVinh68/Mochi-Garden"><img src="assets/project-cards/mochi-garden.svg" alt="Mochi Garden — Blindbox, sưu tầm và trao đổi figure" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/NguyenVinh68/Mochi-Garden"><img src="assets/project-cards/mochi-garden-v2.svg" alt="Mochi Garden — Blindbox, sưu tầm và trao đổi figure" width="100%" /></a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/NguyenVinh68/VinhPortfolio"><img src="assets/project-cards/vinhportfolio.svg" alt="VinhPortfolio — Portfolio song ngữ" width="100%" /></a></td>
