@@ -42,16 +42,14 @@ Mình là **Nguyễn Quang Vinh**, một bạn trẻ yêu thích phát triển w
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=173" alt="Android" />
 </p>
 
-## 📈 Hành trình trên GitHub
+## 🌟 Tiếp tục khám phá
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NguyenVinh68&show_icons=true&hide_border=true&bg_color=0B1020&title_color=65E7C4&text_color=E6EDF3&icon_color=FF8F70&rank_icon=github" alt="Thống kê GitHub của Vinh" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NguyenVinh68&layout=compact&hide_border=true&bg_color=0B1020&title_color=65E7C4&text_color=E6EDF3" alt="Ngôn ngữ trong các repository của Vinh" />
-</div>
+<p align="center">
+  <a href="https://github.com/NguyenVinh68?tab=repositories"><img src="https://img.shields.io/badge/KH%C3%81M%20PH%C3%81-C%C3%81C%20D%E1%BB%B0%20%C3%81N-65E7C4?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Khám phá các dự án" /></a>
+  <a href="https://github.com/NguyenVinh68?tab=overview"><img src="https://img.shields.io/badge/THEO%20D%C3%95I-H%C3%80NH%20TR%C3%8CNH%20CODE-ff8f70?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Theo dõi hành trình code" /></a>
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NguyenVinh68&theme=github-compact&hide_border=true&bg_color=0B1020&color=E6EDF3&line=65E7C4&point=FF8F70" alt="Biểu đồ hoạt động GitHub" width="96%" />
-</div>
+<p align="center"><sub>Biểu đồ đóng góp bên dưới được GitHub cập nhật trực tiếp theo hoạt động của mình.</sub></p>
 
 <br />
 
