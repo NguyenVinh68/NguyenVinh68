@@ -19,14 +19,24 @@ Mình là **Nguyễn Quang Vinh**. Mình thích biến ý tưởng thành sản 
   <a href="https://github.com/NguyenVinh68"><img src="https://komarev.com/ghpvc/?username=NguyenVinh68&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile views" /></a>
 </p>
 
-## // SELECTED BUILDS
+## // PROJECT DECK
 
-| PROJECT | WHAT IT DOES |
-| --- | --- |
-| [🍜 EatCrew](https://github.com/NguyenVinh68/web-dat-do-an-) | Đặt món, theo dõi đơn và quản trị cửa hàng. |
-| [🌱 Mochi Garden](https://github.com/NguyenVinh68/Mochi-Garden) | Sưu tầm và trao đổi 200 figure trong thế giới blindbox. |
-| [✨ VinhPortfolio](https://github.com/NguyenVinh68/VinhPortfolio) | Portfolio cá nhân song ngữ, tập hợp hành trình và dự án. |
-| [🥕 PantryPal](https://github.com/NguyenVinh68/PantryPal_Web) | Quản lý thực phẩm, công thức và kế hoạch bữa ăn. |
+Six builds. Six worlds. Tap a card to open.
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%"><a href="https://github.com/NguyenVinh68/web-dat-do-an-"><img src="assets/project-cards/eatcrew.svg" alt="EatCrew — Đặt món, theo dõi đơn, quản lý quán" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/NguyenVinh68/Mochi-Garden"><img src="assets/project-cards/mochi-garden.svg" alt="Mochi Garden — Blindbox, sưu tầm và trao đổi figure" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/NguyenVinh68/VinhPortfolio"><img src="assets/project-cards/vinhportfolio.svg" alt="VinhPortfolio — Portfolio song ngữ" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/NguyenVinh68/PantryPal_Web"><img src="assets/project-cards/pantrypal.svg" alt="PantryPal — Thực phẩm, công thức và kế hoạch bữa ăn" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/NguyenVinh68/airwatch-vietnam-aqi"><img src="assets/project-cards/airwatch.svg" alt="AirWatch — Chất lượng không khí tại Việt Nam" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/NguyenVinh68/Ledgerly"><img src="assets/project-cards/ledgerly.svg" alt="Ledgerly — Thu chi, ngân sách và mục tiêu tiết kiệm" width="100%" /></a></td>
+  </tr>
+</table>
 
 ## // TOOLKIT
 
