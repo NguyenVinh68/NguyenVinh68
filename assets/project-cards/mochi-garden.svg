@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" role="img" aria-labelledby="title desc">
   <title id="title">Mochi Garden — featured project</title>
-  <desc id="desc">Blindbox · 200 figure · Sưu tầm & trao đổi</desc>
+  <desc id="desc">Blindbox · 200 figure · Sưu tầm &amp; trao đổi</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101A1B"/><stop offset="1" stop-color="#17352F"/></linearGradient>
     <radialGradient id="glow"><stop stop-color="#83E3C1" stop-opacity=".28"/><stop offset="1" stop-color="#83E3C1" stop-opacity="0"/></radialGradient>
@@ -13,7 +13,7 @@
   <path d="M28 30V200" stroke="#83E3C1" stroke-width="3" stroke-linecap="round"/>
   <text x="50" y="48" fill="#83E3C1" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3">02  /  BLINDBOX WORLD</text>
   <text x="48" y="111" fill="#F7F8FC" font-family="Arial, sans-serif" font-size="43" font-weight="700">Mochi Garden</text>
-  <text x="50" y="146" fill="#C8CBD5" font-family="Arial, sans-serif" font-size="16">Blindbox · 200 figure · Sưu tầm & trao đổi</text>
+  <text x="50" y="146" fill="#C8CBD5" font-family="Arial, sans-serif" font-size="16">Blindbox · 200 figure · Sưu tầm &amp; trao đổi</text>
   <text x="50" y="190" fill="#83E3C1" font-family="monospace" font-size="11" font-weight="700" letter-spacing="2">PYTHON  ·  FLASK</text>
   <circle cx="664" cy="111" r="62" fill="none" stroke="#83E3C1" stroke-opacity=".54" stroke-width="1.5"/>
   <circle cx="664" cy="111" r="42" fill="none" stroke="#fff" stroke-opacity=".14"/>
