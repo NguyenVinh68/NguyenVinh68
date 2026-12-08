@@ -1,34 +1,34 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Vinh — Code with curiosity. Web, product, playful ideas." width="100%" />
+  <img src="assets/profile-banner.svg" alt="Vinh — Build, break, repeat." width="100%" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=65E7C4&center=true&vCenter=true&width=760&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Vinh+%F0%9F%91%8B;M%C3%ACnh+th%C3%ADch+bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+s%E1%BA%A3n+ph%E1%BA%A9m;Build+%E2%80%A2+Learn+%E2%80%A2+Repeat" alt="Xin chào, mình là Vinh — mình thích biến ý tưởng thành sản phẩm." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=850&color=C6FF00&center=true&vCenter=true&width=820&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Vinh.;BUILD+%2F+BREAK+%2F+REPEAT.;Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+s%E1%BA%A3n+ph%E1%BA%A9m." alt="Xin chào, mình là Vinh — Build, break, repeat." />
 </div>
 
 <br />
 
-## 👋 Một chút về mình
+## // VỀ MÌNH
 
-Mình là **Nguyễn Quang Vinh**, một bạn trẻ yêu thích phát triển web và xây dựng sản phẩm số. Mình thích học bằng cách làm: bắt đầu từ một ý tưởng nhỏ, đưa nó thành ứng dụng có thể dùng được, rồi tiếp tục cải thiện từng chi tiết.
+Mình là **Nguyễn Quang Vinh**. Mình thích biến ý tưởng thành sản phẩm có thể dùng được — từ giao diện, luồng tính năng cho tới những chi tiết nhỏ khiến trải nghiệm mượt hơn.
 
-- 🧩 Quan tâm đến giao diện, trải nghiệm người dùng và cách các tính năng kết nối thành một sản phẩm hoàn chỉnh.
-- 🌱 Đang tích lũy kinh nghiệm qua các dự án web, ứng dụng và đồ án cá nhân.
-- 🎯 Luôn tò mò, thích thử công nghệ mới và không ngại làm lại cho tốt hơn.
+- **FOCUS** — Web app, sản phẩm số và trải nghiệm người dùng.
+- **MODE** — Học bằng cách làm, thử nghiệm và hoàn thiện từng vòng.
+- **RULE** — Build it. Break it. Make it better.
 
 <p align="center">
-  <a href="https://github.com/NguyenVinh68?tab=repositories"><img src="https://img.shields.io/badge/Projects-kh%C3%A1m%20ph%C3%A1-65E7C4?style=for-the-badge&labelColor=111827" alt="Khám phá dự án" /></a>
-  <a href="https://github.com/NguyenVinh68"><img src="https://komarev.com/ghpvc/?username=NguyenVinh68&label=G%C3%B3c%20nh%C3%ACn&color=ff8f70&style=for-the-badge" alt="Lượt ghé thăm hồ sơ" /></a>
+  <a href="https://github.com/NguyenVinh68?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PROJECTS-C6FF00?style=for-the-badge&logo=github&logoColor=080A0F&labelColor=171A22" alt="Explore projects" /></a>
+  <a href="https://github.com/NguyenVinh68"><img src="https://komarev.com/ghpvc/?username=NguyenVinh68&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile views" /></a>
 </p>
 
-## 🚀 Những dự án mình đang tự hào
+## // SELECTED BUILDS
 
-| Dự án | Một dòng giới thiệu |
+| PROJECT | WHAT IT DOES |
 | --- | --- |
-| [🍜 EatCrew](https://github.com/NguyenVinh68/web-dat-do-an-) | Website đặt món với thực đơn, giỏ hàng, theo dõi đơn và khu vực quản trị. |
-| [🌱 Mochi Garden](https://github.com/NguyenVinh68/Mochi-Garden) | Thế giới blindbox figure với 200 nhân vật, bộ sưu tập và trao đổi. |
-| [✨ VinhPortfolio](https://github.com/NguyenVinh68/VinhPortfolio) | Portfolio cá nhân song ngữ giới thiệu hành trình và các dự án. |
-| [🥕 PantryPal](https://github.com/NguyenVinh68/PantryPal_Web) | Ứng dụng quản lý thực phẩm, công thức và kế hoạch bữa ăn. |
+| [🍜 EatCrew](https://github.com/NguyenVinh68/web-dat-do-an-) | Đặt món, theo dõi đơn và quản trị cửa hàng. |
+| [🌱 Mochi Garden](https://github.com/NguyenVinh68/Mochi-Garden) | Sưu tầm và trao đổi 200 figure trong thế giới blindbox. |
+| [✨ VinhPortfolio](https://github.com/NguyenVinh68/VinhPortfolio) | Portfolio cá nhân song ngữ, tập hợp hành trình và dự án. |
+| [🥕 PantryPal](https://github.com/NguyenVinh68/PantryPal_Web) | Quản lý thực phẩm, công thức và kế hoạch bữa ăn. |
 
-## 🛠️ Góc công cụ
+## // TOOLKIT
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222" alt="JavaScript" />
@@ -42,17 +42,13 @@ Mình là **Nguyễn Quang Vinh**, một bạn trẻ yêu thích phát triển w
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=173" alt="Android" />
 </p>
 
-## 🌟 Tiếp tục khám phá
-
 <p align="center">
-  <a href="https://github.com/NguyenVinh68?tab=repositories"><img src="https://img.shields.io/badge/KH%C3%81M%20PH%C3%81-C%C3%81C%20D%E1%BB%B0%20%C3%81N-65E7C4?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Khám phá các dự án" /></a>
-  <a href="https://github.com/NguyenVinh68?tab=overview"><img src="https://img.shields.io/badge/THEO%20D%C3%95I-H%C3%80NH%20TR%C3%8CNH%20CODE-ff8f70?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="Theo dõi hành trình code" /></a>
+  <a href="https://github.com/NguyenVinh68?tab=repositories"><img src="https://img.shields.io/badge/OPEN-ALL%20PROJECTS-C6FF00?style=for-the-badge&logo=github&logoColor=080A0F&labelColor=171A22" alt="Open all projects" /></a>
+  <a href="https://github.com/NguyenVinh68?tab=overview"><img src="https://img.shields.io/badge/FOLLOW-THE%20BUILD-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=171A22" alt="Follow the build" /></a>
 </p>
 
-<p align="center"><sub>Biểu đồ đóng góp bên dưới được GitHub cập nhật trực tiếp theo hoạt động của mình.</sub></p>
-
-<br />
+<p align="center"><sub>GitHub keeps the live contribution graph just below this card.</sub></p>
 
 <div align="center">
-  <sub>Được làm bằng sự tò mò, nhiều lần thử và một chút trà sữa 🧋</sub>
+  <sub>Curiosity in. Better builds out. ⚡</sub>
 </div>
