@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" role="img" aria-labelledby="title desc">
+  <title id="title">ParkFlow — featured project</title>
+  <desc id="desc">Quản lý bãi đỗ xe, vé QR và phí gửi xe</desc>
+  <defs>
+    <linearGradient id="park-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C1A"/><stop offset="1" stop-color="#1B4036"/></linearGradient>
+    <radialGradient id="park-glow"><stop stop-color="#56BF99" stop-opacity=".3"/><stop offset="1" stop-color="#56BF99" stop-opacity="0"/></radialGradient>
+    <pattern id="park-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/></pattern>
+  </defs>
+  <rect x="2" y="2" width="756" height="226" rx="24" fill="url(#park-bg)"/>
+  <rect x="2" y="2" width="756" height="226" rx="24" fill="url(#park-grid)"/>
+  <ellipse cx="655" cy="112" rx="170" ry="145" fill="url(#park-glow)"/>
+  <rect x="2.5" y="2.5" width="755" height="225" rx="23.5" fill="none" stroke="#76CCAF" stroke-opacity=".55"/>
+  <path d="M28 30V200" stroke="#76CCAF" stroke-width="3" stroke-linecap="round"/>
+  <text x="50" y="48" fill="#9EE4C8" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3">08  /  PARKING MANAGEMENT</text>
+  <text x="48" y="111" fill="#F7F8FC" font-family="Arial, sans-serif" font-size="43" font-weight="700">ParkFlow</text>
+  <text x="50" y="146" fill="#C8CBD5" font-family="Arial, sans-serif" font-size="16">Quản lý chỗ đỗ · Vé QR · Thu phí gửi xe</text>
+  <text x="50" y="190" fill="#9EE4C8" font-family="monospace" font-size="11" font-weight="700" letter-spacing="2">PYTHON  ·  FASTAPI  ·  SQLITE</text>
+  <rect x="610" y="56" width="96" height="112" rx="14" fill="#102820" stroke="#76CCAF" stroke-opacity=".55"/>
+  <path d="M644 143V83h19a16 16 0 0 1 0 32h-19" fill="none" stroke="#9EE4C8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="690" y="200" fill="#F4F4FA" fill-opacity=".6" font-family="monospace" font-size="11">OPEN ↗</text>
+</svg>
