@@ -21,7 +21,7 @@ Mình là **Nguyễn Quang Vinh**. Mình thích biến ý tưởng thành sản 
 
 ## // PROJECT DECK
 
-Seven builds. Seven worlds. Tap a card to open.
+Eight builds. Eight worlds. Tap a card to open.
 
 <table align="center" width="100%">
   <tr>
@@ -38,7 +38,7 @@ Seven builds. Seven worlds. Tap a card to open.
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/NguyenVinh68/VisitFlow"><img src="assets/project-cards/visitflow.svg" alt="VisitFlow — Quản lý khách, lịch hẹn và QR check-in/out" width="100%" /></a></td>
-    <td width="50%"></td>
+    <td width="50%"><a href="https://github.com/NguyenVinh68/ParkFlow"><img src="assets/project-cards/parkflow.svg" alt="ParkFlow — Quản lý chỗ đỗ, vé QR và phí gửi xe" width="100%" /></a></td>
   </tr>
 </table>
 
