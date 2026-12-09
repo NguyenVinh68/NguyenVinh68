@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="230" viewBox="0 0 760 230" role="img" aria-labelledby="title desc">
+  <title id="title">VisitFlow — featured project</title>
+  <desc id="desc">Quản lý khách · Lịch hẹn · QR check-in và check-out</desc>
+  <defs>
+    <linearGradient id="visit-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101622"/><stop offset="1" stop-color="#1D2B50"/></linearGradient>
+    <radialGradient id="visit-glow"><stop stop-color="#6F91FF" stop-opacity=".3"/><stop offset="1" stop-color="#6F91FF" stop-opacity="0"/></radialGradient>
+    <pattern id="visit-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/></pattern>
+  </defs>
+  <rect x="2" y="2" width="756" height="226" rx="24" fill="url(#visit-bg)"/>
+  <rect x="2" y="2" width="756" height="226" rx="24" fill="url(#visit-grid)"/>
+  <ellipse cx="655" cy="112" rx="170" ry="145" fill="url(#visit-glow)"/>
+  <rect x="2.5" y="2.5" width="755" height="225" rx="23.5" fill="none" stroke="#7F9AFF" stroke-opacity=".55"/>
+  <path d="M28 30V200" stroke="#7F9AFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="50" y="48" fill="#9BB0FF" font-family="monospace" font-size="12" font-weight="700" letter-spacing="3">07  /  VISITOR MANAGEMENT</text>
+  <text x="48" y="111" fill="#F7F8FC" font-family="Arial, sans-serif" font-size="43" font-weight="700">VisitFlow</text>
+  <text x="50" y="146" fill="#C8CBD5" font-family="Arial, sans-serif" font-size="16">Quản lý khách · Lịch hẹn · QR check-in/out</text>
+  <text x="50" y="190" fill="#9BB0FF" font-family="monospace" font-size="11" font-weight="700" letter-spacing="2">PYTHON  ·  FASTAPI  ·  SQLITE</text>
+  <rect x="610" y="56" width="96" height="112" rx="14" fill="#111B30" stroke="#7F9AFF" stroke-opacity=".55"/>
+  <path d="M638 146V91a20 20 0 0 1 40 0v55" fill="none" stroke="#9BB0FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M642 146h32" stroke="#9BB0FF" stroke-width="4" stroke-linecap="round"/>
+  <rect x="660" y="112" width="7" height="7" rx="1" fill="#66D9AD"/>
+  <path d="M690 67v18M681 76h18M618 145v12M612 151h12" stroke="#66D9AD" stroke-width="2" stroke-linecap="round"/>
+  <text x="690" y="200" fill="#F4F4FA" fill-opacity=".6" font-family="monospace" font-size="11">OPEN ↗</text>
+</svg>
